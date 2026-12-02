@@ -394,7 +394,7 @@
     const zhWords = [
       { word: "大風", zhuyin: "ㄉㄚˋ ㄈㄥ", tip: "風吹得很大，把東西吹動" },
       { word: "吹", zhuyin: "ㄔㄨㄟ", tip: "嘴巴嘟嘟吹氣，大風吹過來" },
-      { word: "不停", zhuyin: "ㄅㄨˋ ㄖㄥˊ", tip: "沒有停下來（停：ㄖㄥˊ）" },
+      { word: "不停", zhuyin: "ㄅㄨˋ ㄊㄧㄥˊ", tip: "沒有停下來（停：ㄊㄧㄥˊ）" },
       { word: "跑", zhuyin: "ㄆㄠˇ", tip: "雙腳快快動，不停地跑" },
       { word: "我們", zhuyin: "ㄨㄛˇ ㄇㄣ˙", tip: "包含自己和大家一起" },
       { word: "玩", zhuyin: "ㄨㄢˊ", tip: "大家一起開心地玩遊戲" },
@@ -571,7 +571,7 @@
     function startLv1() {
       stopActiveMic();
       const questions = [
-        { lang: "zh-TW", say: "不停", prompt: "聽聽看，哪一個是「ㄅㄨˋ ㄖㄥˊ」？", opts: ["不停", "一起來", "我們", "的"], ans: "不停" },
+        { lang: "zh-TW", say: "不停", prompt: "聽聽看，哪一個是「ㄅㄨˋ ㄊㄧㄥˊ」？", opts: ["不停", "一起來", "我們", "的"], ans: "不停" },
         { lang: "zh-TW", say: "一起來", prompt: "聽聽看，哪一個是「ㄧˋ ㄑㄧˇ ㄌㄞˊ」？", opts: ["大風", "一起來", "跑", "玩"], ans: "一起來" },
         { lang: "zh-TW", say: "大風", prompt: "聽聽看，哪一個是「ㄉㄚˋ ㄈㄥ」？", opts: ["吹", "的", "大風", "不停"], ans: "大風" },
         { lang: "en-US", say: "bear", prompt: "Listen and pick the word:", opts: ["bee", "bear", "ball", "cap"], ans: "bear" },
@@ -754,7 +754,7 @@
       const tasks = [
         { target: "大風", sub: "ㄉㄚˋ ㄈㄥ｜大聲唸出來！", lang: "zh-TW", keys: ["大風", "風"] },
         { target: "一起來", sub: "ㄧˋ ㄑㄧˇ ㄌㄞˊ｜揪大家一起來！", lang: "zh-TW", keys: ["一起來", "一起", "來"] },
-        { target: "不停的跑", sub: "ㄅㄨˋ ㄖㄥˊ ㄉㄜ˙ ㄆㄠˇ｜雙腳快快跑！", lang: "zh-TW", keys: ["不停的跑", "不停", "跑"] },
+        { target: "不停的跑", sub: "ㄅㄨˋ ㄊㄧㄥˊ ㄉㄜ˙ ㄆㄠˇ｜雙腳快快跑！", lang: "zh-TW", keys: ["不停的跑", "不停", "跑"] },
         { target: "apple", sub: "蘋果｜大聲唸出 apple！", lang: "en-US", keys: ["apple"] },
         { target: "bee", sub: "蜜蜂｜大聲唸出 bee！", lang: "en-US", keys: ["bee", "be", "b"] },
         { target: "cat", sub: "貓｜大聲唸出 cat！", lang: "en-US", keys: ["cat", "cats"] }
